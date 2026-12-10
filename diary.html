@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>日記 · Yuk</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 C8 9 7 12 7 15 a5 5 0 0 0 10 0 C17 12 16 9 12 3 Z" fill="#b5532e"/></svg>
+        <span>Yuk</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">首頁</a>
+        <a href="research.html">研究</a>
+        <a href="diary.html" aria-current="page">日記</a>
+        <a href="posts/index.html">文章</a>
+        <a href="reading.html">讀過</a>
+        <a href="about.html">關於</a>
+        <button class="icon-btn" data-theme-toggle aria-label="切換深色模式">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1 class="page-title">日記</h1>
+    <p class="page-sub">寫給自己看。新的在上面。</p>
+
+    <!--
+      新增一篇：複製下面這段，貼在 <ul class="diary"> 的最上面
+      <li>
+        <span class="date">2026.12.10</span><span class="tag">心情 / 想法 / 事件</span>
+        <h3>標題</h3>
+        <p class="did">今天發生了什麼。</p>
+        <p class="mine">我怎麼想：這件事讓我發現自己什麼。</p>
+      </li>
+      日記裡發現的事，可以拿去「研究」頁當某個問題的根據。
+    -->
+    <ul class="diary">
+    </ul>
+    <div class="todo">還沒有日記。照檔案裡註解的格式寫第一篇，或口述給 Claude 幫你排版。</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><span>© 2026 Yuk</span><span>在洞穴裡點一盞自己的燈</span></div>
+  </footer>
+</body>
+</html>

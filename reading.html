@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>讀過清單 · Yuk</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 C8 9 7 12 7 15 a5 5 0 0 0 10 0 C17 12 16 9 12 3 Z" fill="#b5532e"/></svg>
+        <span>Yuk</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">首頁</a>
+        <a href="research.html">研究</a>
+        <a href="diary.html">日記</a>
+        <a href="posts/index.html">文章</a>
+        <a href="reading.html" aria-current="page">讀過</a>
+        <a href="about.html">關於</a>
+        <button class="icon-btn" data-theme-toggle aria-label="切換深色模式">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1 class="page-title">讀過清單</h1>
+    <p class="page-sub">讀過的書與文章，每本附一句當時的想法。</p>
+
+    <!--
+      新增一筆：複製下面這段，放進 <ul class="books"> 裡
+      <li>
+        <span class="book">書名或文章名</span>
+        <span class="when">2026 年 12 月</span>
+        <span class="thought">一句話的想法</span>
+      </li>
+    -->
+    <ul class="books">
+    </ul>
+    <div class="todo">清單還是空的。把你的讀書紀錄貼給我，或照檔案裡的格式自己加，就會顯示在這裡。</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><span>© 2026 Yuk</span><span>在洞穴裡點一盞自己的燈</span></div>
+  </footer>
+</body>
+</html>
